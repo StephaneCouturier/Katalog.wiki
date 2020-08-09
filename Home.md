@@ -42,7 +42,7 @@ please see the blog for new features: https://sourceforge.net/p/katalogg/blog/
 * Hidden files are not included in the catalog process
 
 ### Requirements:
-* Linux, breeze icons theme
+* Linux
 
 ### Story of Katalog
 * Need for a tool to manage files on multiple drives, hoping to get more advanced features later,
