@@ -36,15 +36,15 @@ please see the blog for new features: https://sourceforge.net/p/katalogg/blog/
 * Create Catalog: there is no import function, but any list of files stored as a text file with an extension ".idx" can be used if put into the same collection folder.
 * Collection: to rename a catalog from the app is not available, but this can be done directly by renaming the file in the collection folder. 
 
-###Other known limitations
+### Other known limitations
 * Only full file paths are stored (not size, dates, etc.) 
 * Only available in English
 * Hidden files are not included in the catalog process
 
-###Requirements:
+### Requirements:
 * Linux, breeze icons theme
 
-###Story of Katalog
+### Story of Katalog
 * Need for a tool to manage files on multiple drives, hoping to get more advanced features later,
 * Potential integration with other KDE apps: Dolphin, Filelight, Krename,Kfind, Baloo
 * Own project to learn C++, Qt, and KDE (hoping to contribute to more KDE apps later).
