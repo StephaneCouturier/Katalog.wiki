@@ -9,7 +9,7 @@ Katalog is a desktop application to manage catalogs of files:
 ### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases)
 
 Roadmap
-* v0.x developing all possible features using simple lists of file names
+* v0.x (current) developing all possible features using simple lists of file names
 * v1.x languages, installation, user experience
 * v2.x statistics and other advanced features
 
