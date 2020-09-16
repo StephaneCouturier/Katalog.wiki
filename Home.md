@@ -1,4 +1,4 @@
-## **Welcome to the Katalog wiki!**
+## **Welcome to the wiki of Katalog**
 
 Katalog is a desktop application to manage catalogs of files:
 - catalog from different sources or devices,
