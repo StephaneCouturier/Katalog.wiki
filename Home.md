@@ -1,12 +1,17 @@
-Welcome to the Katalog wiki!
+## **Welcome to the Katalog wiki!**
 
-Katalog is a desktop application to catalog files from different sources or devices, to allow the user searching while the devices are not connected.
+Katalog is a desktop application to manage catalogs of files:
+- catalog from different sources or devices,
+- search files even when the devices are disconnected,
+- access and statistics,
+- currently designed for Linux Plasma
 
-Roadmap:
-0.x developing all possible features using simple lists of file names
-1.x languages, installation, user experience,more file info (size ,date, etc.)
-2.x statistics and other advanced features
+### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases)
 
+Roadmap
+* v0.x developing all possible features using simple lists of file names
+* v1.x languages, installation, user experience
+* v2.x statistics and other advanced features
 
 ### Available features
 
@@ -29,17 +34,12 @@ Roadmap:
     *  Results: A click on the file path/name will try an open it if accessible
     *  Export the results to a text file in the collection folder. If you rename it to .idx, it becomes a catalog that you can search again with more criteria! :)
 
-please see the blog for new features: https://sourceforge.net/p/katalogg/blog/
 
 ### Not available, but workaround
-* Create Catalog: there is an active "Update" button to renew the content of a catalog, but it relies on the catalog generated name. But cataloging the same folder and giving it the same name will act as an update, overwriting the previous file.
-* Create Catalog: there is no import function, but any list of files stored as a text file with an extension ".idx" can be used if put into the same collection folder.
-* Collection: to rename a catalog from the app is not available, but this can be done directly by renaming the file in the collection folder. 
+* Create Catalog: there is no import function yet, but any list of files stored as a text file with an extension ".idx", can be used and manually adapted if put into the same collection folder.
 
 ### Other known limitations
-* Only full file paths are stored (not size, dates, etc.) 
 * Only available in English
-* Hidden files are not included in the catalog process
 
 ### Requirements:
 * Linux with Plasma
@@ -47,4 +47,4 @@ please see the blog for new features: https://sourceforge.net/p/katalogg/blog/
 ### Story of Katalog
 * Need for a tool to manage files on multiple drives, hoping to get more advanced features later,
 * Potential integration with other KDE apps: Dolphin, Filelight, Krename,Kfind, Baloo
-* Own project to learn C++, Qt, and KDE (hoping to contribute to more KDE apps later).
+* Own project to learn C++, Qt, and KF5
