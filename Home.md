@@ -7,14 +7,14 @@ Katalog is a desktop application to manage catalogs of files:
 - currently designed for Linux Plasma
 
 ### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases)
-![search_0.8.png](https://sourceforge.net/p/katalogg/screenshot/search_0.8.png)
-![create_0.8.png](https://sourceforge.net/p/katalogg/screenshot/create_0.8.png)
-![collection_0.8.png](https://sourceforge.net/p/katalogg/screenshot/collection_0.8.png)
+![search_0.8.png](https://sourceforge.net/p/katalogg/screenshot/search_0.10.png)
+![create_0.8.png](https://sourceforge.net/p/katalogg/screenshot/create_0.10.png)
+![collection_0.8.png](https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png)
+![collection_0.8.png](https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png)
 
 Roadmap
-* v0.x (current) developing all possible features using simple lists of file names
-* v1.x languages, installation, user experience
-* v2.x statistics and other advanced features
+* v0.x (current) English, stabilization of storing data for long term support.
+* v1.x languages, installation
 
 ### Available features
 
