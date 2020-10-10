@@ -3,9 +3,9 @@
 * To Search, you need to have [created](https://github.com/StephaneCouturier/Katalog/wiki/Create) at least one catalog in your [collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection).
 * By default, the Search only filters results based on the text you entered in the line _Text_.
 * When needed, you can refine or reduce the number of results using **multi criteria** at the same time: 
- * how to use this [search text](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-text-criteria),
- * which [catalog(s) to search from](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-catalog-criteria),
- * and [file attributes](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-file-criteria) such as size or type.
+  * how to use this [search text](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-text-criteria),
+  * which [catalog(s) to search from](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-catalog-criteria),
+  * and [file attributes](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-file-criteria) such as size or type.
 * A [context menu](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-context-menu) (right click) on a file found will gives you many options to use the result of your search.
 
 ![search_0.10.1.png](https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png)
