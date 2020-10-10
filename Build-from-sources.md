@@ -1,5 +1,5 @@
 ## Summary
-this page provide guidance to build Katalog from source.
+This page provides guidance to build Katalog from source.
 
 ## Development environment
 * Linux distribution + Plasm  (ex: www.mageia.org, www.opensuse.org, etc.)
