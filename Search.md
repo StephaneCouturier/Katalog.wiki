@@ -5,7 +5,7 @@
 * When needed, you can refine or reduce the number of results using **multi criteria** at the same time: how to use this text, which catalog(s) to search from, file type, file size, and more.
 * A **context menu** (right click) on a file found will gives you many options to use the result of your search.
 
-![search_0.8.png](https://sourceforge.net/p/katalogg/screenshot/search_0.10.png)
+![search_0.8.png](https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png)
 
 ## Search Text criteria
 
