@@ -7,3 +7,8 @@
 
 ![search_0.8.png](https://sourceforge.net/p/katalogg/screenshot/search_0.10.png)
 
+## Search Text criteria
+
+## Search Catalog criteria
+
+## Search File criteria
