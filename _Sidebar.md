@@ -1,8 +1,10 @@
+[Home](https://github.com/StephaneCouturier/Katalog/wiki)
 
 Help/Documentation:
-- Search
-- Collection
-- Explore
-- Storage
-- Statistics
-- Settings
+- [Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)
+- [Collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection)
+- [Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore)
+- [Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)
+- [Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)
+- [Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)
+- [Settings](https://github.com/StephaneCouturier/Katalog/wiki/Settings)
