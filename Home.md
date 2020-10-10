@@ -1,21 +1,21 @@
 ## **Welcome to the wiki of Katalog**
 
-Katalog is a desktop application to manage catalogs of files:
-- catalog from different sources or devices,
-- search files even when the devices are disconnected,
-- access and statistics,
+**Katalog is a desktop application to manage catalogs of files:**
+- **catalog** from different sources or devices,
+- **search** files even when the devices are disconnected,
+- **Organize** and get **statistics**,
 - currently designed for Linux Plasma
 
 ### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases/download/v0.10.1/Katalog_0.10.1)
 
 Screenshots:
 
-<a ref="https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png"><img src="https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png" alt="search screenshot" width="500"/></a>
+<a ref="https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png"><img src="https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png" alt="search screenshot" width="800"/></a>
 
-<a ref="https://sourceforge.net/p/katalogg/screenshot/create_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/create_0.10.png" alt="create screenshot" width="250"/></a>
-<a ref="https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png" alt="collection screenshot" width="250"/></a>
-<a ref="https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png" alt="collection screenshot" width="250"/></a>
-<a ref="https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png" alt="screenshot" width="250"/></a>
+<a ref="https://sourceforge.net/p/katalogg/screenshot/create_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/create_0.10.png" alt="create screenshot" width="200"/></a>
+<a ref="https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png" alt="collection screenshot" width="200"/></a>
+<a ref="https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png" alt="collection screenshot" width="200"/></a>
+
 
 Roadmap
 * v0.x (current) English, stabilization of storing data for long term support.
