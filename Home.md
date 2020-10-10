@@ -9,7 +9,9 @@ Katalog is a desktop application to manage catalogs of files:
 ### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases/download/v0.10.1/Katalog_0.10.1)
 
 Screenshots:
-<a ref="https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png"><img src="https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png" alt="search screenshot" width="250"/></a>
+
+<a ref="https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png"><img src="https://sourceforge.net/p/katalogg/screenshot/search_0.10.1.png" alt="search screenshot" width="500"/></a>
+
 <a ref="https://sourceforge.net/p/katalogg/screenshot/create_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/create_0.10.png" alt="create screenshot" width="250"/></a>
 <a ref="https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png" alt="collection screenshot" width="250"/></a>
 <a ref="https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/statistics_0.10.png" alt="collection screenshot" width="250"/></a>
