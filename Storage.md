@@ -1,0 +1,7 @@
+## Summary
+This page describes all the features of the **Storage** screen and how to use them.
+* A **Storage** is an actual physical device from which you can create one of more catalogs.
+* Using them can help you searching on multiple catalogs linked with a particular storage.
+* They will also help you see more [statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics) about all your devices and what they store.
+
+<a href="https://sourceforge.net/p/katalogg/screenshot/storage_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/storage_0.10.png" alt="storage screenshot" width="800"/></a>
