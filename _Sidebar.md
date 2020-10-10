@@ -1,6 +1,6 @@
 [Home](https://github.com/StephaneCouturier/Katalog/wiki)
 
-### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases)
+### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases/download/v.010/Katalog)
 
 Help/Documentation:
 - [Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)
