@@ -1,6 +1,6 @@
 ## Summary
 This page describes all the features of the **Explore** screen and how to use them.
-* This view will only show information and selecting a catalog from the **[Collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** screen and clicking the button "View"
+* This view will only show information after selecting a catalog from the **[Collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** screen and clicking the button "View"
 * It will then display the list of files of this catalog.
 * No further feature at this time. See the [backlog of Explore development](https://github.com/users/StephaneCouturier/projects/1?card_filter_query=explore).
 
