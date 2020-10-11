@@ -1,6 +1,6 @@
 ## **Welcome to the wiki of Katalog**
 
-**Katalog is a desktop application to manage catalogs of files:**
+**Katalog is a desktop application to manage storage and catalogs of files:**
 - **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** catalogs from different sources or devices,
 - **[Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)** files even when the devices are disconnected,
 - Organize your **[Collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** of catalogs and **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)**, ** and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
