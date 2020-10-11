@@ -1,5 +1,5 @@
 ## Summary
-This page describes all the features of the **Explore** screen and how to use them. (status = <span style="font-color:green">up-to-date</span>)
+This page describes all the features of the **Explore** screen and how to use them. (status = <span style="font-color:#00a933;">up-to-date</span>)
 * This view will only show information after selecting a catalog from the **[Collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** screen and clicking the button "View"
 * It will then display the list of files of this catalog.
 * A context 
