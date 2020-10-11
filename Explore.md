@@ -7,5 +7,3 @@ This page describes all the features of the **Explore** screen and how to use th
 
 <a href="https://sourceforge.net/p/katalogg/screenshot/explore_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/explore_0.10.png" alt="explore screenshot" width="800"/></a>
 
-
-<p style="color:#00a933;">up-to-date</p>
