@@ -1,6 +1,6 @@
 ## Summary
 This page describes all the features of the **Search** screen and how to use them.
-* To Search, you need to have [created](https://github.com/StephaneCouturier/Katalog/wiki/Create) at least one catalog in your [collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection).
+* To Search for files, you need to have [created](https://github.com/StephaneCouturier/Katalog/wiki/Create) at least one catalog in your [collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection).
 * By default, the Search only filters results based on the text you entered in the line _Text_.
 * When needed, you can refine or reduce the number of results using **multi criteria** at the same time: 
   * how to use this [search text (1)](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-text-criteria),
