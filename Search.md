@@ -17,6 +17,12 @@ This page describes all the features of the **Search** screen and how to use the
 
 ## Search File criteria
 
+File Types:
+* Image: .png .jpg .gif .xcf .tif .bmp
+* Audio: .mp3 .wav .ogg .aif
+* Video: .wmv .avi .mp4 .mkv .flv .webm
+* Text : .txt .pdf .odt .idx .html .rtf .doc .docx .epub
+
 ## File context menu
 
 ## Other features
