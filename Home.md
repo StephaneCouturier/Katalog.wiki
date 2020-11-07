@@ -6,7 +6,7 @@
 - Organize your **[Collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** of catalogs and **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)**, and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
 - currently available in English, for Linux with Plasma or Windows 64.
 
-### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases/download/v0.11/Katalog_0.11)
+### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases/tag/v0.12)
 
 Screenshots:
 
