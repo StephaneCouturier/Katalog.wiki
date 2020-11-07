@@ -4,7 +4,7 @@
 * The collection screen lists all catalogs of the "Current collection folder", each catalog being a file indexing files of a given location called "Source path".
 * a list of buttons is enable once a catalog is selected, enabling actions on the selected catalog.
 
-<a href="https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/collection_0.10.png" alt="collection screenshot" width="800"/></a>
+<a href="https://sourceforge.net/p/katalogg/screenshot/collection_0.12.png"><img src="https://sourceforge.net/p/katalogg/screenshot/collection_0.12.png" alt="collection screenshot" width="800"/></a>
 
 ## Current collection folder
 * Button "Select": opens a dialog to select the collection folder. 
