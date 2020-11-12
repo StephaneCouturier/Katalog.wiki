@@ -1,5 +1,5 @@
 [Home page](https://github.com/StephaneCouturier/Katalog/wiki)
-### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases/tag/v0.12)
+### [Get Katalog!](https://github.com/StephaneCouturier/Katalog/releases/tag/v0.13)
 
 Features/Help:
 - [Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)
