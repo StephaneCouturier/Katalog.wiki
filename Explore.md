@@ -5,5 +5,5 @@ This page describes all the features of the **Explore** screen and how to use th
 * A context 
 * No further feature at this time. See the [backlog of Explore development](https://github.com/users/StephaneCouturier/projects/1?card_filter_query=explore).
 
-<a href="https://sourceforge.net/p/katalogg/screenshot/explore_0.10.png"><img src="https://sourceforge.net/p/katalogg/screenshot/explore_0.10.png" alt="explore screenshot" width="800"/></a>
+<a href="https://sourceforge.net/p/katalogg/screenshot/explore_0.14.png"><img src="https://sourceforge.net/p/katalogg/screenshot/explore_0.14.png" alt="explore screenshot" width="800"/></a>
 
