@@ -10,10 +10,6 @@ This page describes all the features of the **Storage** screen and how to use th
 ## Feature
 
 
-## Fixing for new versions
-v0.13 -> v0.14
-With your favorite spreadsheet app, edit your storage.csv file.
-It is a tabulation-separated file.
-You only need to invert the first 2 columns:
-was:  name, ID
-should now be: ID, name
+## Fix for new versions
+* **v0.13 -> v0.14**:  Edit your _storage.csv_ file (It is a tabulation-separated file).
+ You just need to invert the first 2 columns:  Name, ID  >  ID, Name
