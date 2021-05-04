@@ -5,7 +5,7 @@ This screen allow the user to Create a catalog of files. This is done in 3 steps
 * Select options to include/exclude the files
 * Define storage (optional) and name (can be generated based on the folder path), and Create
 
-<a href="https://sourceforge.net/p/katalogg/screenshot/create_0.14.png"><img src="https://sourceforge.net/p/katalogg/screenshot/create_0.14.png" alt="create screenshot" width="800"/></a>
+<a href="https://sourceforge.net/p/katalogg/screenshot/create_0.17.png"><img src="https://sourceforge.net/p/katalogg/screenshot/create_0.17.png" alt="create screenshot" width="800"/></a>
 
 File Types:
 * Image: .png .jpg .gif .xcf .tif .bmp
