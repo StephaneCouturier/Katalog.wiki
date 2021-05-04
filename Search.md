@@ -9,7 +9,7 @@ This page describes all the features of the **Search** screen and how to use the
 * A [context menu (4)](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-context-menu) (right click) on a file found will gives you many options to use the result of your search.
 * and there are many [more features (5)](https://github.com/StephaneCouturier/Katalog/wiki/Search#other-features).
 
-![search_0.13.png](https://sourceforge.net/p/katalogg/screenshot/search_0.14.png)
+![search_0.17.png](https://sourceforge.net/p/katalogg/screenshot/search_0.17.png)
 
 ## Search Text criteria
 
