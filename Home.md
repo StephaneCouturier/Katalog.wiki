@@ -6,6 +6,11 @@
 - Organize your collection of **[Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** and **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)**, and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
 - currently available in English, for Linux(Plasma) and Windows.
 
+**First use / tips**
+- Simply start with the **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** screen. Create your first catalog and experiment!
+- All data are stored in several files stored in the [Collection folder](https://github.com/StephaneCouturier/Katalog/wiki/Settings#collection-folder). There is not one file containing everything. Instead, having multiple files grants flexibility to manage one or several collection. Each catalog of files is a different file, all statistics are in one file, all storage devices are stored in one file.
+
+
 ### [Get Katalog!](https://sourceforge.net/projects/katalogg)
 
 Screenshots:
