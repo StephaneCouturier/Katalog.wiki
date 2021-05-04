@@ -4,3 +4,9 @@ This page describes all the features of the **Settings** screen and how to use t
 * Enable or disable (default) keeping a copy of a catalog before updating it
 * Choose the theme for the application
 
+### Collection folder
+* Select
+* Reload
+* Open
+
+# Theme
