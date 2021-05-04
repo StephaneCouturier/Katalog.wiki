@@ -1,9 +1,9 @@
 [Home page](https://github.com/StephaneCouturier/Katalog/wiki)
 ### [Get Katalog!](https://sourceforge.net/projects/katalogg)
 
-Features/Help:
+Features/Screens:
 - [Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)
-- [Collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection)
+- [Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Catalogs)
 - [Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore)
 - [Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)
 - [Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)
