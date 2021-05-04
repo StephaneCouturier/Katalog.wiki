@@ -1,5 +1,3 @@
-## **First use**
-
 **Here are a set of tips and key info to know to start smoothly:**
 - Simply start with the [Create](https://github.com/StephaneCouturier/Katalog/wiki/Create) screen. Create your first catalog and experiment!
 - All data are stored in several files stored in the [Collection folder](https://github.com/StephaneCouturier/Katalog/wiki/Settings#collection-folder)
