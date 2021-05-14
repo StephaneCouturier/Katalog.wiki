@@ -14,3 +14,10 @@ The buttons (act on selected catalog)
 * **Edit**:     Open the file in your default text editor. This allows for instance to change a criteria, or storage name.
 * **View**:     Show the statistics of the selected catalog in the [Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics) screen.
 * **Delete**:   Delete the catalog. (This does not delete the backup file, nor the related values in the statistics.csv)
+
+## Import
+It is now possible to import all VVV physical volumes from one export file made using tabulation as separator.
+Each VVV physical volume will become 1 catalog. 
+Limit: the source path and other info about the volume are not available in the export.
+- In VVV, choose File / Export...,  and select TAB as Separator
+- From Katalog, screen Catalogs; click the Import button and select the file created previously.
