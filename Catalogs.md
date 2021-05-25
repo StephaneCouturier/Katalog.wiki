@@ -11,9 +11,10 @@ The buttons (act on selected catalog)
 * **Explore**:  Opens the selected catalog file in the [Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore) screen to view the catalog's files.
 * **Rename**:   Renames the selected catalog file. (Warning: the catalog name will not be renamed in the statistics file. It can be done manually editing the statistics.csv)
 * **Update**:   Updates the catalog by listing all files from its source path, according to its criteria (type of file, hidden files, tec.)
-* **Edit**:     Opens the file in your default text editor. See details below before modifying any field.
+* **[Edit](https://github.com/StephaneCouturier/Katalog/wiki/Catalogs#edit)**:     Opens the file in your default text editor. See details below before modifying any field.
 * **View**:     Shows the statistics of the selected catalog in the [Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics) screen.
 * **Delete**:   Deletes the catalog. (This does not delete the backup file, nor the related values in the statistics.csv)
+* **[Import](https://github.com/StephaneCouturier/Katalog/wiki/Catalogs#import)**:   Imports a catalog from another tool.
 
 ## Import
 It is now possible to import all VVV physical volumes from one export file made using tabulation as separator.
