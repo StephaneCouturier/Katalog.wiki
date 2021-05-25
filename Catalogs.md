@@ -11,7 +11,7 @@ The buttons (act on selected catalog)
 * **Explore**:  Opens the selected catalog file in the [Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore) screen to view the catalog's files.
 * **Rename**:   Renames the selected catalog file. (Warning: the catalog name will not be renamed in the statistics file. It can be done manually editing the statistics.csv)
 * **Update**:   Updates the catalog by listing all files from its source path, according to its criteria (type of file, hidden files, tec.)
-* **Edit**:     Open the file in your default text editor. This allows for instance to change a criteria, or storage name.
+* **Edit**:     Open the file in your default text editor. See details below before modifying any field.
 * **View**:     Show the statistics of the selected catalog in the [Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics) screen.
 * **Delete**:   Delete the catalog. (This does not delete the backup file, nor the related values in the statistics.csv)
 
@@ -21,3 +21,18 @@ Each VVV physical volume will become 1 catalog.
 Limit: the source path and other info about the volume are not available in the export.
 - In VVV, choose File / Export...,  and select TAB as Separator
 - From Katalog, screen Catalogs; click the Import button and select the file created previously.
+
+## Edit
+It generally recommended to Create a new catalog with the right initial settings: source path, file type, include Hidden Files, and storage, rather than modify the catalog file directly.
+
+Pending new features in Katalog, this allows user to adjust manually:
+
+Mandatory lines:
+<catalogSourcePath>
+<catalogFileCount>
+<catalogTotalFileSize>
+<catalogIncludeHidden>
+<catalogFileType>
+<catalogStorage>
+<catalogIncludeSymblinks>
+
