@@ -11,9 +11,9 @@ The buttons (act on selected catalog)
 * **Explore**:  Opens the selected catalog file in the [Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore) screen to view the catalog's files.
 * **Rename**:   Renames the selected catalog file. (Warning: the catalog name will not be renamed in the statistics file. It can be done manually editing the statistics.csv)
 * **Update**:   Updates the catalog by listing all files from its source path, according to its criteria (type of file, hidden files, tec.)
-* **Edit**:     Open the file in your default text editor. See details below before modifying any field.
-* **View**:     Show the statistics of the selected catalog in the [Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics) screen.
-* **Delete**:   Delete the catalog. (This does not delete the backup file, nor the related values in the statistics.csv)
+* **Edit**:     Opens the file in your default text editor. See details below before modifying any field.
+* **View**:     Shows the statistics of the selected catalog in the [Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics) screen.
+* **Delete**:   Deletes the catalog. (This does not delete the backup file, nor the related values in the statistics.csv)
 
 ## Import
 It is now possible to import all VVV physical volumes from one export file made using tabulation as separator.
@@ -28,11 +28,19 @@ It generally recommended to Create a new catalog with the right initial settings
 Pending new features in Katalog, this allows user to adjust manually:
 
 Mandatory lines:
-<catalogSourcePath>
-<catalogFileCount>
-<catalogTotalFileSize>
-<catalogIncludeHidden>
-<catalogFileType>
-<catalogStorage>
-<catalogIncludeSymblinks>
 
+`<catalogSourcePath>`  + path of the source folder to be catalogued
+
+`<catalogFileCount>` + number of files (usually calculated by Katalog)
+
+`<catalogTotalFileSize>` + total size of the files (usually calculated by Katalog)
+
+`<catalogIncludeHidden>` + true or false
+
+`<catalogFileType>` + one of the values:  All, Audio, Image, Text, Video
+
+`<catalogStorage>` + name_of_the_storage
+
+`<catalogIncludeSymblinks>` + true or false
+
+Changing catalogSourcePath, catalogIncludeHidden, catalogFileType, catalogIncludeSymblinks will only be visible regarding the files in the catalog, after running the Update on this catalog.
