@@ -4,7 +4,8 @@
 - **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** catalogs from different sources or devices,
 - **[Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)** files even when the devices are disconnected,
 - Organize your collection of **[Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** and **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)**, and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
-- currently available in English, for Linux(Plasma) and Windows.
+- currently available in English and French
+- Linux(Plasma) and Windows.
 
 **First use / tips**
 - Simply start with the **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** screen. Create your first catalog and experiment!
