@@ -1,5 +1,5 @@
 ## Summary
-This page describes all the features of the **Explore** screen and how to use them. Updated as of Release [v0.10.1](https://github.com/StephaneCouturier/Katalog/releases/tag/v0.10.1).
+This page describes all the features of the **Explore** screen and how to use them.
 * This view will only show information after selecting a catalog from the **[Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** screen and clicking the button "View"
 * It will then display the list of files of this catalog.
 * A context 
