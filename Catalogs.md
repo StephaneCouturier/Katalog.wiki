@@ -24,7 +24,7 @@ Limit: the source path and other info about the volume are not available in the 
 - From Katalog, screen Catalogs; click the Import button and select the file created previously.
 
 ## Edit
-It generally recommended to Create a new catalog with the right initial settings: source path, file type, include Hidden Files, and storage, rather than modify the catalog file directly.
+It is generally recommended to Create a new catalog with the right initial settings: source path, file type, include Hidden Files, and storage, rather than modify the catalog file directly.
 
 Pending new features in Katalog, this allows user to adjust manually:
 
