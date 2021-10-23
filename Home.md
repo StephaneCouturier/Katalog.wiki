@@ -3,7 +3,7 @@
 **Katalog is a desktop application to manage storage and catalogs of files:**
 - **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** catalogs from different sources or devices,
 - **[Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)** files even when the devices are disconnected,
-- Organize your collection of **[Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Collection)** and **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)**, and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
+- Organize your collection of **[Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Catalogs)** and **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)**, and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
 - currently available in English and French
 - Linux(Plasma) and Windows.
 
