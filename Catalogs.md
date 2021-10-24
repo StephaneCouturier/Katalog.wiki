@@ -17,11 +17,11 @@ The buttons (act on selected catalog)
 * **[Import](https://github.com/StephaneCouturier/Katalog/wiki/Catalogs#import)**:   Imports a catalog from another tool.
 
 ## Import
-It is now possible to import all VVV physical volumes from one export file made using tabulation as separator.
-Each VVV physical volume will become 1 catalog. 
+It is now possible to import all VVV physical volumes from one export file made using tabulation as separator.<br/>
+Each VVV physical volume will become 1 catalog. <br/>
 Limit: the source path and other info about the volume are not available in the export.
 - In VVV, choose File / Export...,  and select TAB as Separator
-- From Katalog, screen Catalogs; click the Import button and select the file created previously.
+- From Katalog, screen Catalogs: click the Import button and select the file created previously.
 
 ## Edit
 It is generally recommended to Create a new catalog with the right initial settings: source path, file type, include Hidden Files, and storage, rather than modify the catalog file directly.
