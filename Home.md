@@ -1,9 +1,9 @@
-## **Welcome to the wiki of Katalog** 
+## Welcome to the wiki of Katalog
 <div span class="float-left">
-<img src="https://a.fsdn.com/allura/p/katalogg/icon?fe3a53ba68dc42dbb78568ad3322e5ef2f7aeebbf5aee67a312cb0255b56a2ab?&w=90" alt="search screenshot" width="100" />
+<img align="right" src="https://a.fsdn.com/allura/p/katalogg/icon?fe3a53ba68dc42dbb78568ad3322e5ef2f7aeebbf5aee67a312cb0255b56a2ab?&w=90" alt="search screenshot" width="100" />
 </div>
 
-### **Katalog is a desktop application to manage storage and catalogs of files:**
+### Katalog is a desktop application to manage storage and catalogs of files
 - **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** catalogs from different sources or devices,
 - **[Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)** files even when the devices are disconnected,
 - **[Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore)** the contents of the catalogs while devices are disconnected,
