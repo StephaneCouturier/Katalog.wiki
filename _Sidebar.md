@@ -11,5 +11,7 @@ Features/Screens:
 - [Settings](https://github.com/StephaneCouturier/Katalog/wiki/Settings)
 
 Development
+- [Releases](https://github.com/StephaneCouturier/Katalog/releases)
+- [Kanban](https://github.com/users/StephaneCouturier/projects/1)
 - [Build from sources](https://github.com/StephaneCouturier/Katalog/wiki/Build-from-sources)
 - [Code structure](https://github.com/StephaneCouturier/Katalog/wiki/Code-structure)
