@@ -1,6 +1,6 @@
 ## Summary
 * This page describes all the features of the _Catalogs_ screen and how to use them.
-* The _Catalogs_ screen lists all catalogs of the [current Collection folder](https://github.com/StephaneCouturier/Katalog/wiki/Explore), each catalog being a file indexing files of a given location called "Source path".
+* The _Catalogs_ screen lists all catalogs of the [current Collection folder](https://github.com/StephaneCouturier/Katalog/wiki/Explore), each catalog is an index of files from a given location called "Source path".
 * The row of buttons is enabled once a catalog is selected, allowing actions on the selected catalog.
 
 <a href="https://sourceforge.net/p/katalogg/screenshot/catalogs_0.17.png"><img src="https://sourceforge.net/p/katalogg/screenshot/catalogs_0.17.png" alt="collection screenshot" width="800"/></a>
