@@ -12,12 +12,13 @@ This page describes all the features of the **Search** screen and how to use the
 ![search_0.17.png](https://sourceforge.net/p/katalogg/screenshot/search_0.17.png)
 
 ## Search Text criteria and buttons:
-The "Text" area is the place to type the text to be used for the search.
+### "Text" is the place to type the text to be used for the search.
 It can be used to find folders, files, or files in certain folders.
 
-This text can be paste from the clipboard.
+### This text can be paste from the clipboard
 
-This text can also be "cleaned" from special characters, facilitating the search of key words from a copied/paste text.
+### This text can also be "cleaned" from special characters 
+facilitating the search of key words from a copied/paste text.
 List of characters removed by this function:
 * . 
 * , 
