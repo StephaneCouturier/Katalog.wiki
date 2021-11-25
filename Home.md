@@ -2,6 +2,7 @@
 <img align="center" src="https://scontent-frt3-1.xx.fbcdn.net/v/t39.30808-6/254616714_190780239883401_6183466488333997749_n.png?_nc_cat=106&ccb=1-5&_nc_sid=e3f864&_nc_ohc=HZ3rFCtFuJwAX_d6aM3&tn=wJkLwZkNHJZXLBtB&_nc_ht=scontent-frt3-1.xx&oh=bacca08939498dadb1748afafd998e1b&oe=61A31593
 " alt="search screenshot" width="700"/>
 </div>
+Follow <a href="https://www.facebook.com/Katalog-107117844916308">Katalog on Facebook<img src="https://s.qwant.com/fav/f/a/fr-fr_facebook_com.ico"/></a>
 
 ## Welcome to the wiki of Katalog
 <div span class="float-left">
