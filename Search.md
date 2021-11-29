@@ -56,9 +56,9 @@ Set the range of file modified date.
 * Open Folder
 
 (With the example of the full path of a file: _/home/user/documents/filename.txt_
-* Copy folder path :                  _/home/user/documents_
-* Copy file absolute path :           _/home/user/documents/filename.txt_
-* Copy file name with extension :     _filename.txt_
-* Copy file name without extension :  _filename_
+* Copy folder path:                  _/home/user/documents_
+* Copy file absolute path:           _/home/user/documents/filename.txt_
+* Copy file name with extension:     _filename.txt_
+* Copy file name without extension:  _filename_
 
 ## Other features
