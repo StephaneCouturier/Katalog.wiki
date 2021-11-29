@@ -55,7 +55,7 @@ Set the range of file modified date.
 * Open File
 * Open Folder
 
-(With the example of the full path of a file: _/home/user/documents/filename.txt_
+Copy to clipboard some file information, with the example of the full path of a file: _/home/user/documents/filename.txt_
 * Copy folder path:                  _/home/user/documents_
 * Copy file absolute path:           _/home/user/documents/filename.txt_
 * Copy file name with extension:     _filename.txt_
