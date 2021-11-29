@@ -52,13 +52,13 @@ Set the range of file modified date.
 ## Search Catalog criteria
 
 ## File context menu
-Open File
-Open Folder
+* Open File
+* Open Folder
 
 (With the example of the full path of a file: _/home/user/documents/filename.txt_
-Copy folder path                   /home/user/documents
-Copy file absolute path            /home/user/documents/filename.txt
-Copy file name with extension      filename.txt
-Copy file name without extension   filename
+* Copy folder path                   /home/user/documents
+* Copy file absolute path            /home/user/documents/filename.txt
+* Copy file name with extension      filename.txt
+* Copy file name without extension   filename
 
 ## Other features
