@@ -1,7 +1,7 @@
 <div>
 <img align="center" src="https://github.com/StephaneCouturier/Katalog/blob/master/images/Banner_1.06.png" alt="search screenshot" width="700"/>
 </div>
-Follow <a href="https://www.facebook.com/Katalog-107117844916308">Katalog on Facebook<img src="https://s.qwant.com/fav/f/a/fr-fr_facebook_com.ico"/></a>
+<br/>Follow <a href="https://www.facebook.com/Katalog-107117844916308">Katalog on Facebook<img src="https://s.qwant.com/fav/f/a/fr-fr_facebook_com.ico"/></a><br/><br/>
 
 ## Welcome to the wiki of Katalog
 <div span class="float-left">
