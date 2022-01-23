@@ -28,10 +28,10 @@
 
 **Screenshots:**
 
-<a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Search_1.07.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Search_1.07.png" alt="search screenshot" width="800"/></a>
+<a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Search_1.08.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Search_1.08.png" alt="search screenshot" width="800"/></a>
 
 <a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Create_1.03.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Create_1.03.png" alt="create screenshot" width="200"/></a>
-<a href="https://sourceforge.net/p/katalogg/screenshot/catalogs_0.17.png"><img src="https://sourceforge.net/p/katalogg/screenshot/catalogs_0.17.png" alt="catalogs screenshot" width="200"/></a>
+<a href="https://sourceforge.net/p/katalogg/screenshot/Catalogs_1.08.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Catalogs_1.08.png" alt="catalogs screenshot" width="200"/></a>
 <a href="https://sourceforge.net/p/katalogg/screenshot/statistics_1.00.png"><img src="https://sourceforge.net/p/katalogg/screenshot/statistics_1.00.png" alt="statistics screenshot" width="200"/></a>
 
 ### Story of Katalog
