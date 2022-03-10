@@ -1,64 +1,133 @@
 ## Summary
-This page describes all the features of the **Search** screen and how to use them.
-* To Search for files, you need to have [created](https://github.com/StephaneCouturier/Katalog/wiki/Create) at least one catalog in your [collection](https://github.com/StephaneCouturier/Katalog/wiki/Collection).
-* By default, the Search only filters results based on the text you entered in the line _Text_.
-* When needed, you can refine or reduce the number of results using **multi criteria** at the same time: 
-  * how to use this [search text (1)](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-text-criteria),
-  * which [catalog-s to search from (2)](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-catalog-criteria),
-  * and [file attributes (3)](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-file-criteria) such as size or type.
-* A [context menu (4)](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-context-menu) (right click) on a file found will gives you many options to use the result of your search.
-* and there are many [more features (5)](https://github.com/StephaneCouturier/Katalog/wiki/Search#other-features).
+This page describes all the features of the **Search** screen and how to use them.<br/>
+The main features of this screen are:
+
+* Search for files from the Catalogs or from connected drives
+* Use multiple **criteria** to refine and reduce the number of results:
+  * the Search will filter results based on the text you entered in the line _Text_ by default.
+  * and can be refined with more [search text options](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-text-criteria),
+  * providing [file attributes](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-file-criteria) such as size or type,
+  * highlighting [duplicated files](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-duplicates),
+* Use the **Results** with a [context menu](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-context-menu) (right click) or Export them,
+* Re-use previous criteria from the Search History.
+* All search history and criteria are saved and available the next time Katalog is opened, except for the results themselves.
 
 ![Search_1.08v2.png](https://sourceforge.net/p/katalogg/screenshot/Search_1.08v2.png)
 
-## Search Text criteria
-### "Text" is the place to type the text to be used for the search.
-A word is here a group of characters separated from other ones by spaces.
-It can be used to find folders, files, or files in certain folders.
+## Search from the Catalogs or from connected drives
 
-### With
-* _All Words_: a file or folder is returned if all the words in the Text.
-* _Begin With_: only for the file name, the file name must start with the Text (including spaces between words)
-* _Any word_: a file or folder is returned if one word of the Text is found 
+While Katalog is specifically designed to manage catalogs of files to search offline, it is still possible to search directly on connected (online) drives.
+In the left panel, the tab "Filters" is split into 2 parts, only one can be activated:
 
-### In
-* File names only
-* Folder names only
-* Folder and File names
+### Search in file catalogs
+Use 3 optional filters to limit the list of catalogs in which to search for files:
+- Location: this is listing distinct locations as entered in the screen "Storage". Selecting one location reduces the list of Storage devices and Catalogs to the matching ones.
+- Storage:  this is listing distinct storage devices as entered in the screen "Storage". Selecting one storage device reduces the list to the matching Catalogs.
+- Catalogs: this is the list of all catalogs, reduced if Location or Storage filters were used, and helps searching into 1 specific catalog.
 
-### Show folders only
-Option to display folders only as results instead of the files.
+### Search in connected drives
+Search directly on the computer and connected drives.
+This could save time when looking into a specific folder rather than an entire catalog, or to get a quick result after recent changes without having to update a catalog.
+<br/>
+<br/>
+## Search criteria
 
-### This text can be paste from the clipboard
+This panel is foldable and groups all criteria that can refine and reduce the number of results.<br/>
+They apply to file path and names, file information, and tags, and can identify duplicates.<br/>
+Results can be a list of files, or a list of folders containing matching files.<br/>
 
-### This text can also be "cleaned" from special characters 
-Facilitating the search of key words from a copied/paste text.
-List of characters removed by this function:  .  ,  _  - (  )  [  ]  {  } 
+### Search Text criteria
+
+#### "Text" is the place to type the text to be used for the search.
+Definition: Here a "word" is a group of characters separated from another group by a space character.<br/>
+This can be used to find folders, files, or files in certain folders.<br/>
+By default this is the only criteria selected<br/>
+All criteria can be blanked/reset with the Reset button.
+
+To facilitate the search of key words from a copied text:
+- This text can be paste from the clipboard,
+- and it can be cleaned from special characters: removed by this function:  .  ,  _  - (  )  [  ]  {  } 
+<br/>
+When available, clicking the check box placed before a criteria will enable/disable the criteria, without losing the selected values.<br/>
+
+#### With
+Specify how the words typed in the "Text" should be used:
+* _All Words_: a file or folder is returned only if all the words in the Text are found.
+* _Begin With_: only for the "File names" option, the file name must start with the Text (including spaces between words).
+* _Any word_: a file or folder is returned if at least one of the words in Text is found.
+
+#### In
+Specify in what part of the absolute file path the Text should be used.
+* _File names only_:        the Text words will be used only to look into filenames.
+* _Folder path only_:       the Text words will be used only to look into the folder paths.
+* _Folder and File names_:  the Text words will be used to look both into the folder paths and the file names.
+
+#### case sensitive
+Force the search to match exact characters (small caps or capital letters).
+
+#### exclude
+As opposed to the "Text", this will exclude results if _any_ of the words provided is found in the file path or name.
 
 
-## Search File criteria
-### Size
-Set the range of file size by entering a number and unit for the minimum and maximum.
+#### Size
+Set the range of file size by entering a number and unit for the minimum and maximum file size.
 
-### Dates
+#### Dates
 Set the range of file modified date.
 
-### File Types
+#### File Types
 * Image: .png .jpg .gif .xcf .tif .bmp .raw
 * Audio: .mp3 .wav .ogg .aif
 * Video: .wmv .avi .mp4 .mkv .flv .webm
 * Text : .txt .pdf .odt .idx .html .rtf .doc .docx .epub
 
-## Search Catalog criteria
+#### Show folders only
+Option to display folders only as results instead of the files.
 
-## File context menu
-* Open File
-* Open Folder
+#### Duplicates on
+Option to refine the results and only display the files that could be duplicates.<br/>
+The notion of Duplicates can be defined as one or a combination of several parts:
+the Name, the Size, the Date Modified.
+At least one of these options is necessary to consider what could be duplicates.
 
-Copy to clipboard some file information, with the example of the full path of a file: _/home/user/documents/filename.txt_
+#### Tags
+Option to refine results on a selected _Tag_.
+Tags are defined in the screen _Tags_. Currently only folders can be tagged.
+
+## Results
+The results of the search are displayed in this area.<br/>
+
+### Catalogs with results
+The left panel shows the list of Catalogs in which results where found.<br/>
+A click on one of these Catalogs will trigger the same search but refined on the selected catalog.<br/>
+This panel can be hidden to save space and display more file results information.<br/>
+
+### Files (or Duplicates) found
+The right panel shows the list of files or folder that where found mathcing the Search criteria.<br/>
+The top part indicates the number of files found or the number of duplicates (number of unique results) and the total size of the files found. <br/>
+The icon next opens a windows to see more statistics on the results:<br/>
+total size, min, max, average size, min, max date.<br/><br/>
+The button _Export Results_ on the right side will create a csv file, named with the date and containing all results data. 
+It will be located in the Collection folder.<br/>
+
+### File context menu
+Right clicking on a result line will open a context menu with the following options:
+* Open File:  the default app of the computer will be used to open the file, if it is available/online.
+* Open Folder: the default file manager of the computer will be used to open the folder and display its contents, if it is available/online.
+
+Copy to the clipboard some file information, with the example of the full path of a file: _/home/user/documents/filename.txt_
 * Copy folder path:                  _/home/user/documents_
 * Copy file absolute path:           _/home/user/documents/filename.txt_
 * Copy file name with extension:     _filename.txt_
 * Copy file name without extension:  _filename_
 
-## Other features
+File operations:
+* Move to Trash
+* Delete file
+
+
+## Search History
+Every time a Search is launched, the Search criteria and selected Catalogs are saved to a history file located in the Collection folder.<br/>
+This file is then loaded and displayed in this table.
+A click on a line of the table will restore all criteria values to the Search criteria and allow to re-run the exact same search as before or facilitate some adaptation.<br/>
+This panel can be hidden to save space and display more file results information.<br/>
