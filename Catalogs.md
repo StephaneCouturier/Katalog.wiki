@@ -3,7 +3,7 @@
 * The _Catalogs_ screen lists all catalogs of the [current Collection folder](https://github.com/StephaneCouturier/Katalog/wiki/Explore), each catalog is an index of files from a given location called "Source path".
 * The row of buttons is enabled once a catalog is selected, allowing actions on the selected catalog.
 
-<a href="https://sourceforge.net/p/katalogg/screenshot/catalogs_0.17.png"><img src="https://sourceforge.net/p/katalogg/screenshot/catalogs_0.17.png" alt="collection screenshot" width="800"/></a>
+<a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Catalogs_1.08.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Catalogs_1.08.png" alt="collection screenshot" width="800"/></a>
 
 ## Actions buttons
 The buttons (act on selected catalog)
