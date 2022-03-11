@@ -69,6 +69,7 @@ Force the search to match exact characters (small caps or capital letters).
 #### exclude
 As opposed to the "Text", this will exclude results if _any_ of the words provided is found in the file path or name.
 
+### File criteria
 
 #### Size
 Set the range of file size by entering a number and unit for the minimum and maximum file size.
@@ -84,6 +85,8 @@ Set the range of file modified date.
 
 #### Show folders only
 Option to display folders only as results instead of the files.
+
+### Other criteria
 
 #### Duplicates on
 Option to refine the results and only display the files that could be duplicates.<br/>
