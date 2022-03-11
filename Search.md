@@ -6,7 +6,7 @@ The main features of this screen are:
 * Use multiple **criteria** to refine and reduce the number of results:
   * the Search will filter results based on the text you entered in the line _Text_ by default.
   * and can be refined with more [search text options](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-text-criteria),
-  * providing [file attributes](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-file-criteria) such as size or type,
+  * providing [file attributes](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-criteria) such as size or type,
   * highlighting [duplicated files](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-duplicates),
 * Use the **Results** with a [context menu](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-context-menu) (right click) or Export them,
 * Re-use previous criteria from the Search History.
