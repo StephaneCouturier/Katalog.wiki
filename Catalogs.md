@@ -41,8 +41,7 @@ It is generally recommended to Create a new catalog with the right initial setti
 Catalog information (source path, file type, etc.) can be modified.
 
 
-* **Rename**:   Renames the selected catalog file. (Warning: the catalog name will not be renamed in the statistics file. It can be done manually editing the statistics.csv)
-
+* **Rename**:   Renames the selected catalog file. The catalog can be renamed in the statistics file.
 
 ### Technical information about catalog definition:
 The definition of the catalog and the list of files itself are all stored into the catalog file.
