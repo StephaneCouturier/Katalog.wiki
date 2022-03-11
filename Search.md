@@ -38,7 +38,8 @@ Results can be a list of files, or a list of folders containing matching files.<
 
 ### Search Text criteria
 
-#### "Text" is the place to type the text to be used for the search.
+#### Text
+This area is the place to type the text to be used for the search.
 Definition: Here a "word" is a group of characters separated from another group by a space character.<br/>
 This can be used to find folders, files, or files in certain folders.<br/>
 By default this is the only criteria selected<br/>
