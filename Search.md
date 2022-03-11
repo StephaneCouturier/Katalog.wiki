@@ -31,13 +31,11 @@ This could save time when looking into a specific folder rather than an entire c
 <br/>
 <br/>
 ## Search criteria
-
-This panel is foldable and groups all criteria that can refine and reduce the number of results.<br/>
+This panel groups all criteria that can refine and reduce the number of results. It can be hidden.<br/>
 They apply to file path and names, file information, and tags, and can identify duplicates.<br/>
 Results can be a list of files, or a list of folders containing matching files.<br/>
 
 ### Search Text criteria
-
 #### Text
 This area is the place to type the text to be used for the search.
 Definition: Here a "word" is a group of characters separated from another group by a space character.<br/>
@@ -78,10 +76,10 @@ Set the range of file size by entering a number and unit for the minimum and max
 Set the range of file modified date.
 
 #### File Types
-* Image: .png .jpg .gif .xcf .tif .bmp .raw
-* Audio: .mp3 .wav .ogg .aif
-* Video: .wmv .avi .mp4 .mkv .flv .webm
-* Text : .txt .pdf .odt .idx .html .rtf .doc .docx .epub
+* _Image_: .png .jpg .gif .xcf .tif .bmp .raw
+* _Audio_: .mp3 .wav .ogg .aif
+* _Video_: .wmv .avi .mp4 .mkv .flv .webm
+* _Text_: .txt .pdf .odt .idx .html .rtf .doc .docx .epub
 
 #### Show folders only
 Option to display folders only as results instead of the files.
@@ -110,28 +108,28 @@ This panel can be hidden to save space and display more file results information
 The right panel shows the list of files or folder that where found mathcing the Search criteria.<br/>
 The top part indicates the number of files found or the number of duplicates (number of unique results) and the total size of the files found. <br/>
 The icon next opens a windows to see more statistics on the results:<br/>
-total size, min, max, average size, min, max date.<br/><br/>
+Total size, min, max, average size, min, max date.<br/><br/>
 The button _Export Results_ on the right side will create a csv file, named with the date and containing all results data. 
 It will be located in the Collection folder.<br/>
 
 ### File context menu
 Right clicking on a result line will open a context menu with the following options:
-* Open File:  the default app of the computer will be used to open the file, if it is available/online.
-* Open Folder: the default file manager of the computer will be used to open the folder and display its contents, if it is available/online.
+* _Open File_:  the default app of the computer will be used to open the file, if it is available/online.
+* _Open Folder_: the default file manager of the computer will be used to open the folder and display its contents, if it is available/online.
 
 Copy to the clipboard some file information, with the example of the full path of a file: _/home/user/documents/filename.txt_
-* Copy folder path:                  _/home/user/documents_
-* Copy file absolute path:           _/home/user/documents/filename.txt_
-* Copy file name with extension:     _filename.txt_
-* Copy file name without extension:  _filename_
+* _Copy folder path_:                  _/home/user/documents_
+* _Copy file absolute path_:           _/home/user/documents/filename.txt_
+* _Copy file name with extension_:     _filename.txt_
+* _Copy file name without extension_:  _filename_
 
 File operations:
-* Move to Trash
-* Delete file
+* _Move to Trash_
+* _Delete file_
 
 
 ## Search History
-Every time a Search is launched, the Search criteria and selected Catalogs are saved to a history file located in the Collection folder.<br/>
-This file is then loaded and displayed in this table.
+Every time a Search is triggered, the Search criteria and selected Catalogs are saved to a history file located in the Collection folder.<br/>
+This file is then loaded and displayed in this table.<br/>
 A click on a line of the table will restore all criteria values to the Search criteria and allow to re-run the exact same search as before or facilitate some adaptation.<br/>
 This panel can be hidden to save space and display more file results information.<br/>
