@@ -21,9 +21,9 @@ In the left panel, the tab "Filters" is split into 2 parts, only one can be acti
 
 ### Search in file catalogs
 Use 3 optional filters to limit the list of catalogs in which to search for files:
-- Location: this is listing distinct locations as entered in the screen "Storage". Selecting one location reduces the list of Storage devices and Catalogs to the matching ones.
-- Storage:  this is listing distinct storage devices as entered in the screen "Storage". Selecting one storage device reduces the list to the matching Catalogs.
-- Catalogs: this is the list of all catalogs, reduced if Location or Storage filters were used, and helps searching into 1 specific catalog.
+- _Location_: this is listing distinct locations as entered in the screen "Storage". Selecting one location reduces the list of Storage devices and Catalogs to the matching ones.
+- _Storage_:  this is listing distinct storage devices as entered in the screen "Storage". Selecting one storage device reduces the list to the matching Catalogs.
+- _Catalogs_: this is the list of all catalogs, reduced if Location or Storage filters were used, and helps searching into 1 specific catalog.
 
 ### Search in connected drives
 Search directly on the computer and connected drives.
