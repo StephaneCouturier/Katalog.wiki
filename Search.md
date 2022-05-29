@@ -12,7 +12,7 @@ The main features of this screen are:
 * Re-use previous criteria from the Search History.
 * All search history and criteria are saved and available the next time Katalog is opened, except for the results themselves.
 
-![Search_1.08v2.png](https://sourceforge.net/p/katalogg/screenshot/Search_1.08v2.png)
+![Search_1.12.png](https://sourceforge.net/p/katalogg/screenshot/Search_1.12.png)
 
 ## Search from the Catalogs or from connected drives
 
