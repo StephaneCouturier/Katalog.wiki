@@ -4,7 +4,7 @@
 * Each catalog is an index of files from a given location called **source path**.
 * The row of buttons is enabled once a catalog is selected, allowing various actions on the selected catalog.
 
-<a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Catalogs_1.08.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Catalogs_1.08.png" alt="collection screenshot" width="800"/></a>
+<a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Catalogs_1.12.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Catalogs_1.12.png" alt="collection screenshot" width="800"/></a>
 
 
 ## List and selection
