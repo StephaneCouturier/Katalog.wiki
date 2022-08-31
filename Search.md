@@ -92,6 +92,12 @@ The notion of Duplicates can be defined as one or a combination of several parts
 the Name, the Size, the Date Modified.
 At least one of these options is necessary to consider what could be duplicates.
 
+
+#### Differences
+Find differences between 2 catalogs (useful to compare with a backup for instance).<br/>
+As for Duplicates, it combines with other Search criteria and the notion of difference can be applied to Name, Size, or Date Modified.
+
+
 #### Tags
 Option to refine results on a selected _Tag_.
 Tags are defined in the screen _Tags_. Currently only folders can be tagged.
