@@ -1,6 +1,6 @@
 ## Welcome to Katalog's wiki
 <div>
-<img align="center" src="https://github.com/StephaneCouturier/Katalog/blob/master/images/Banner_1.06.png" alt="search screenshot" width="700"/>
+<img align="center" src="https://github.com/StephaneCouturier/Katalog/blob/katalog_master/images/Banner_1.06.png" alt="search screenshot" width="700"/>
 </div>
 <div align="center">
 <br/>Follow <a href="https://www.facebook.com/Katalog-107117844916308">Katalog on Facebook<img src="https://s.qwant.com/fav/f/a/fr-fr_facebook_com.ico"/></a><br/><br/>
@@ -28,7 +28,7 @@
 
 **Screenshots:**
 
-<a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Search_1.12.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Search_1.12.png" alt="search screenshot" width="800"/></a>
+<a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Search_1.14.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Search_1.14.png" alt="search screenshot" width="800"/></a>
 
 <a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Create_1.03.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Create_1.03.png" alt="create screenshot" width="200"/></a>
 <a href="https://sourceforge.net/p/katalogg/screenshot/Catalogs_1.12.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Catalogs_1.12.png" alt="catalogs screenshot" width="200"/></a>
