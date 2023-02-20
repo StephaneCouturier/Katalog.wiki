@@ -12,7 +12,7 @@
 
 ### Katalog is a desktop application to manage storage and catalogs of files
 - **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** catalogs from different sources or devices,
-- **[Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)** files even when the devices are disconnected, and find duplicates
+- **[Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)** files even when the devices are disconnected, and find duplicates or differences
 - **[Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore)** the contents of the catalogs while devices are disconnected,
 - Organize your collection of **[Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Catalogs)** and **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)** devices, and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
 - currently available in English, French, Czech, and German
