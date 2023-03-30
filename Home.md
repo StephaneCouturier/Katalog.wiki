@@ -37,4 +37,4 @@
 ### Story of Katalog
 * Need for a tool to manage files on multiple drives, with most advanced features,
 * Potential integration with other KDE apps: Dolphin, Filelight, Krename,Kfind, Baloo
-* Fun project to learn C++, Qt, and KF5 
+* Fun project to learn C++, Qt, and KF5 (although KF5 libraries are not used in the available version now)
