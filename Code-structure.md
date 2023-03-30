@@ -8,3 +8,4 @@ This page provides information about how the source code is organized and any co
 ## Code practice
 * Comments, comments, comments.
 * variables:  first word lower cap, all other starting with capital letter:    thisIsAVariableName.
+* database fields: to help with compatibility between SQLite and Postgres, field are lower case, words separated by underscore: this_is_a_fied_name
