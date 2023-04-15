@@ -7,9 +7,7 @@ This page describes all the features of the **Storage** screen and how to use th
 
 <a href="https://sourceforge.net/p/katalogg/screenshot/Storage_1.08.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Storage_1.08.png" alt="storage screenshot" width="800"/></a>
 
-## Feature
+## Features
 
-
-## Fix for new versions
-* **v0.13 -> v0.14**:  Edit your _storage.csv_ file (It is a tabulation-separated file).
- You just need to invert the first 2 columns:  Name, ID  >  ID, Name
+### Edition
+All storage device fields can be edited with a double click on the values.
