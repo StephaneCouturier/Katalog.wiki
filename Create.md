@@ -6,7 +6,7 @@ It is done in 3 steps:
 1. Select options to include or exclude some particular files.
 1. Define the storage (optional) and the name (can be generated based on the folder path), and Create
 
-<a href="https://sourceforge.net/p/katalogg/screenshot/Create_1.03.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Create_1.03.png" alt="create screenshot" width="800"/></a>
+<a href="https://sourceforge.net/p/katalogg/screenshot/Create_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Create_1.20.png" alt="create screenshot" width="800"/></a>
 
 ## Select the Source path
 The source path for the device or directory with the files to be included in the new catalog can be selected in 3 ways:
