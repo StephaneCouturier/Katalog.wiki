@@ -1,5 +1,5 @@
 ## Summary
-<a href="https://sourceforge.net/p/katalogg/screenshot/statistics_1.00.png"><img align="right" src="https://sourceforge.net/p/katalogg/screenshot/statistics_1.00.png" alt="statistics screenshot" width="400"/></a>
+<a href="https://sourceforge.net/p/katalogg/screenshot/Statistics_1.20.png"><img align="right" src="https://sourceforge.net/p/katalogg/screenshot/Statistics_1.20.png" alt="statistics screenshot" width="400"/></a>
 This page describes all the features of the **Statistics** screen and how to use them.<br/>
 This screen provides views of the contents and the evolution of a collection: 
 1. Per catalog, a view in time of the number of files or the total file size.
