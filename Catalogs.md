@@ -59,8 +59,6 @@ Each catalog file contains first a series of mandatory lines:
 
 `<catalogStorage>` + name_of_the_storage
 
-`<catalogIncludeSymblinks>` + true or false
-
 This is then followed by the list of files, with 1 file information per line, file field are tab separated.
 
 Changing catalogSourcePath, catalogIncludeHidden, catalogFileType, catalogIncludeSymblinks impact and define which files will be listed in the catalog.
