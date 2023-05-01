@@ -33,7 +33,7 @@
 <a href="https://sourceforge.net/p/katalogg/screenshot/Create_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Create_1.20.png" alt="create screenshot" width="200"/></a>
 <a href="https://sourceforge.net/p/katalogg/screenshot/Catalogs_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Catalogs_1.20.png" alt="catalogs screenshot" width="200"/></a>
 <a href="https://sourceforge.net/p/katalogg/screenshot/Statistics_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Statistics_1.20.png" alt="statistics screenshot" width="200"/></a>
-<a href="https://sourceforge.net/p/katalogg/screenshot/Storage_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Storage_1.20.png" alt="statistics screenshot" width="200"/></a>
+<a href="https://sourceforge.net/p/katalogg/screenshot/Storage_1.20.2.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Storage_1.20.2.png" alt="statistics screenshot" width="200"/></a>
 
 ### Story of Katalog
 * Need for a tool to manage files on multiple drives, with most advanced features,
