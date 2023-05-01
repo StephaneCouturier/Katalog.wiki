@@ -18,12 +18,12 @@
 <br/>
 
 ### How to install or run
-- Linux: download the linux tar to use a portable version, running the file Katalog.sh
-- Windows: download and run the win64 installer which will create a menu entry, or download the win64 zip to use a portable version, running the file Katalog.exe
+- Linux: download and extract the file Katalog_linux_portable_x.xx.tar.gz, then run the file Katalog.sh
+- Windows: download and run the win64 installer.exe which will create a menu entry, or download the win64 zip file to use a portable version directly running the file Katalog.exe
 
 ### First use / tips
 - Simply start with the **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** screen. Create your first catalog and experiment!
-- All data are stored in several files stored in the [Collection folder](https://github.com/StephaneCouturier/Katalog/wiki/Settings#collection-folder). There is not one file containing everything. Instead, having multiple files grants flexibility to manage one or several collection. Each catalog of files is a different file, all statistics are stored in one file, all storage devices are stored in one file too.
+- Note about data : all are stored in several files stored in the [Collection folder](https://github.com/StephaneCouturier/Katalog/wiki/Settings#collection-folder). There is not one file containing everything. Instead, having multiple files grants flexibility to manage one or several collection. Each catalog of files is a different file, all statistics are stored in one file, all storage devices are stored in one file too.
 
 
 **Screenshots:**
@@ -36,6 +36,6 @@
 <a href="https://sourceforge.net/p/katalogg/screenshot/Storage_1.20.2.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Storage_1.20.2.png" alt="statistics screenshot" width="200"/></a>
 
 ### Story of Katalog
-* Need for a tool to manage files on multiple drives, with most advanced features,
-* Potential integration with other KDE apps: Dolphin, Filelight, Krename,Kfind, Baloo
+* Need for a multi-platform tool to manage files on multiple drives, with most advanced features,
+* Potential integration with other linux / KDE apps: Dolphin, Filelight, Krename,Kfind, Baloo, etc.
 * Fun project to learn C++, Qt, and KF5 (although KF5 libraries are not used in the available version now)
