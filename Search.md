@@ -24,21 +24,22 @@ In the left panel, the tab "Filters" is split into 2 parts, only one can be acti
 Use 3 optional filters to limit the list of catalogs in which to search for files:
 - _Location_: this is listing distinct locations as entered in the screen "Storage". Selecting one location reduces the list of Storage devices and Catalogs to the matching ones.
 - _Storage_:  this is listing distinct storage devices as entered in the screen "Storage". Selecting one storage device reduces the list to the matching Catalogs.
-- _Catalogs_: this is the list of all catalogs, reduced if Location or Storage filters were used, and helps searching into 1 specific catalog.
+- _Catalogs_: this narrows the search down to 1 specific catalog.
 
 ### Search in connected drives
 Search directly on the computer and connected drives.
-This could save time when looking into a specific folder rather than an entire catalog, or to get a quick result after recent changes without having to update a catalog.
+This can save time to search in a specific folder rather than an entire drove or catalog, or it can help to get a quick view after recent changes without having to update a catalog before.
 <br/>
 <br/>
 ## Search criteria
 This panel groups all criteria that can refine and reduce the number of results. It can be hidden.<br/>
-They apply to file path and names, file information, and tags, and can identify duplicates.<br/>
+They apply to file path and names, file information, and tags, and can identify duplicates, or help see differences between 2 catalogs<br/>
 Results can be a list of files, or a list of folders containing matching files.<br/>
 
 ### Search Text criteria
-#### Text
-This area is the place to type the text to be used for the search.
+#### File name
+This area is the place to type the text to be used for the search on file name, which may include the file path.
+
 Definition: Here a "word" is a group of characters separated from another group by a space character.<br/>
 This can be used to find folders, files, or files in certain folders.<br/>
 By default this is the only criteria selected<br/>
