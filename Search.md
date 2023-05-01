@@ -8,7 +8,8 @@ The main features of this screen are:
   * and can be refined with more [search text options](https://github.com/StephaneCouturier/Katalog/wiki/Search#search-text-criteria),
   * providing [file attributes](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-criteria) such as size or type,
   * highlighting [duplicated files](https://github.com/StephaneCouturier/Katalog/wiki/Search#duplicates-on),
-* Use the **Results** with a [context menu](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-context-menu) (right click) or Export them,
+  * or highlighting [differences](https://github.com/StephaneCouturier/Katalog/wiki/Search#differences-on) between 2 catalogs.
+* Use the **Results** with a [context menu](https://github.com/StephaneCouturier/Katalog/wiki/Search#file-context-menu) (right click) or [Export Results](https://github.com/StephaneCouturier/Katalog/wiki/Search#export-results) them,
 * Re-use previous criteria from the Search History.
 * All search history and criteria are saved and available the next time Katalog is opened, except for the results themselves.
 
@@ -93,7 +94,7 @@ the Name, the Size, the Date Modified.
 At least one of these options is necessary to consider what could be duplicates.
 
 
-#### Differences
+#### Differences on
 Find differences between 2 catalogs (useful to compare with a backup for instance).<br/>
 As for Duplicates, it combines with other Search criteria and the notion of difference can be applied to Name, Size, or Date Modified.
 
@@ -115,6 +116,8 @@ The right panel shows the list of files or folder that where found mathcing the 
 The top part indicates the number of files found or the number of duplicates (number of unique results) and the total size of the files found. <br/>
 The icon next opens a windows to see more statistics on the results:<br/>
 Total size, min, max, average size, min, max date.<br/><br/>
+
+### Export Results
 The button _Export Results_ on the right side will create a csv file, named with the date and containing all results data. 
 It will be located in the Collection folder.<br/>
 
