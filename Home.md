@@ -28,7 +28,7 @@
 
 **Screenshots:**
 
-<a href="https://sourceforge.net/p/katalogg/screenshot/Search_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Search_1.20.png" alt="search screenshot" width="800"/></a>
+<a href="https://sourceforge.net/p/katalogg/screenshot/Search_1.21.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Search_1.21.png" alt="search screenshot" width="800"/></a>
 
 <a href="https://sourceforge.net/p/katalogg/screenshot/Create_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Create_1.20.png" alt="create screenshot" width="200"/></a>
 <a href="https://sourceforge.net/p/katalogg/screenshot/Catalogs_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Catalogs_1.20.png" alt="catalogs screenshot" width="200"/></a>
