@@ -5,7 +5,7 @@ This page describes all the features of the **Storage** screen and how to use th
 * They will also help you see more [statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics) about all your devices and what they store.
 * They can be allocated to a location, which can be useful for Search or Statistics features.
 
-<a href="https://sourceforge.net/p/katalogg/screenshot/Storage_1.20.png"><img src="https://sourceforge.net/p/katalogg/screenshot/Storage_1.20.png" alt="storage screenshot" width="800"/></a>
+<a href="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Storage_1.20.2.png"><img src="https://a.fsdn.com/con/app/proj/katalogg/screenshots/Storage_1.20.2.png" alt="storage screenshot" width="800"/></a>
 
 ## Features
 
