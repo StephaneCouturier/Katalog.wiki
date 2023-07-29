@@ -8,7 +8,9 @@ Features/Screens:
 - [Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore)
 - [Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)
 - [Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)
+- [Virtual](https://github.com/StephaneCouturier/Katalog/wiki/Virtual)
 - [Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)
+- [Filters](https://github.com/StephaneCouturier/Katalog/wiki/Filters)
 - [Settings](https://github.com/StephaneCouturier/Katalog/wiki/Settings)
 
 Development
