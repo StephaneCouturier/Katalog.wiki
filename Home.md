@@ -1,6 +1,6 @@
 ## Welcome to Katalog's wiki
 <div>
-<img align="center" src="https://github.com/StephaneCouturier/Katalog/blob/katalog_master/images/Banner.png" alt="search screenshot" width="700"/>
+<img align="center" src="https://scontent-cdg4-3.xx.fbcdn.net/v/t39.30808-6/341767879_245600794637039_1849518685285814670_n.png?_nc_cat=104&ccb=1-7&_nc_sid=5f2048&_nc_ohc=gjEjnwYvrHkAX8YDqxO&_nc_ht=scontent-cdg4-3.xx&oh=00_AfCB0dOEh091sTa4_qL4Mnt-5zvnH2OECGeXQX_Ms4NHqw&oe=65FAC0D7" alt="search screenshot" width="700"/>
 </div>
 <div align="center">
 <br/>Follow <a href="https://www.facebook.com/Katalog-107117844916308">Katalog on Facebook<img src="https://s.qwant.com/fav/f/a/fr-fr_facebook_com.ico"/></a><br/><br/>
