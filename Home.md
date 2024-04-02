@@ -1,9 +1,9 @@
 ## Welcome to Katalog's wiki
 <div>
-<img align="center" src="https://scontent-cdg4-3.xx.fbcdn.net/v/t39.30808-6/341767879_245600794637039_1849518685285814670_n.png?_nc_cat=104&ccb=1-7&_nc_sid=5f2048&_nc_ohc=gjEjnwYvrHkAX8YDqxO&_nc_ht=scontent-cdg4-3.xx&oh=00_AfCB0dOEh091sTa4_qL4Mnt-5zvnH2OECGeXQX_Ms4NHqw&oe=65FAC0D7" alt="search screenshot" width="700"/>
+<img align="center" src="https://scontent-cdg4-3.xx.fbcdn.net/v/t39.30808-6/341767879_245600794637039_1849518685285814670_n.png?_nc_cat=104&ccb=1-7&_nc_sid=5f2048&_nc_ohc=mUWA6oijjsMAX8anJpC&_nc_ht=scontent-cdg4-3.xx&oh=00_AfCXpggynTpZggh4rBZomXGKQMeRTcIOSjFO2b-3I2fNLQ&oe=66124397" alt="search screenshot" width="700"/>
 </div>
 <div align="center">
-<br/>Follow <a href="https://www.facebook.com/Katalog-107117844916308">Katalog on Facebook<img width=75 src="https://scontent-cdg4-3.xx.fbcdn.net/v/t39.8562-6/422083590_1312812522712666_5569536549360094726_n.png?_nc_cat=111&ccb=1-7&_nc_sid=f537c7&_nc_ohc=H0A2EmY6-PQAX_5e6tN&_nc_oc=AQmC85TGUUTP3GtEnUrV6PL-2x1medjM98ihvDlEMS1sCYlvwtoFM5hKZ-cgtwekjD7oeg3blXhXymNE8XfmDcLr&_nc_ht=scontent-cdg4-3.xx&oh=00_AfADcyPEM_BBRqb4ZoDeMKoMiN8MIkdFtKK5TWCc7gKy6Q&oe=65FA657C"/></a><br/><br/>
+<br/>Follow <a href="https://www.facebook.com/Katalog-107117844916308">Katalog on Facebook<img width=75 src="https://scontent-cdg4-3.xx.fbcdn.net/v/t39.8562-6/422083590_1312812522712666_5569536549360094726_n.png?_nc_cat=111&ccb=1-7&_nc_sid=f537c7&_nc_ohc=hLW23e7__WsAX8PPvnK&_nc_oc=AdipQ6sp-2-nkHr-1s3sUmhj3TzYxU4YZM3IbVQAH8WVrNk3OQIFSfaabtUJ-3Tpy6Gc7kRp5P5wd7_Xi0Tv0huk&_nc_ht=scontent-cdg4-3.xx&oh=00_AfDSmFn9kSryIiNsM5a8tVqZNqHeiUSUVHFu0m6i9-8TLA&oe=6612207C"/></a><br/><br/>
 </div>
 
 ### Katalog is a desktop application to manage storage and catalogs of files
