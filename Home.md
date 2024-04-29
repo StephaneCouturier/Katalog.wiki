@@ -5,7 +5,9 @@
 <div align="center">
 <br/>Follow <a href="https://www.facebook.com/Katalog-107117844916308">Katalog on Facebook<img width=75 src="https://scontent-cdg4-3.xx.fbcdn.net/v/t39.8562-6/422083590_1312812522712666_5569536549360094726_n.png?_nc_cat=111&ccb=1-7&_nc_sid=f537c7&_nc_ohc=hLW23e7__WsAX8PPvnK&_nc_oc=AdipQ6sp-2-nkHr-1s3sUmhj3TzYxU4YZM3IbVQAH8WVrNk3OQIFSfaabtUJ-3Tpy6Gc7kRp5P5wd7_Xi0Tv0huk&_nc_ht=scontent-cdg4-3.xx&oh=00_AfDSmFn9kSryIiNsM5a8tVqZNqHeiUSUVHFu0m6i9-8TLA&oe=6612207C"/></a><br/><br/>
 </div>
-### Katalog is a desktop application to manage catalogs of disks and files to search and get statistics. 
+
+### Katalog is a desktop application to manage catalogs of disks and files to search and get statistics.
+
 - **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** catalogs from different sources or devices,
 - **[Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)** files even when the devices are disconnected, and find duplicates or differences
 - **[Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore)** the contents of the catalogs while devices are disconnected,
