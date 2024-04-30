@@ -4,14 +4,15 @@
 
 Features/Screens:
 - [Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)
-- [Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Catalogs)
+- [Filters](https://github.com/StephaneCouturier/Katalog/wiki/Filters)
+- [Device](https://github.com/StephaneCouturier/Katalog/wiki/Device)
 - [Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore)
 - [Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)
-- [Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)
-- [Virtual](https://github.com/StephaneCouturier/Katalog/wiki/Virtual)
 - [Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)
-- [Filters](https://github.com/StephaneCouturier/Katalog/wiki/Filters)
 - [Settings](https://github.com/StephaneCouturier/Katalog/wiki/Settings)
+
+- [Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Catalogs)
+- [Storage](https://github.com/StephaneCouturier/Katalog/wiki/Storage)
 
 Development
 - [Releases](https://github.com/StephaneCouturier/Katalog/releases)
