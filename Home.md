@@ -11,7 +11,7 @@
 - **[Create](https://github.com/StephaneCouturier/Katalog/wiki/Create)** catalogs of files from several devices and directories,
 - **[Search](https://github.com/StephaneCouturier/Katalog/wiki/Search)** the files even when the devices are disconnected, and find duplicates or differences
 - **[Explore](https://github.com/StephaneCouturier/Katalog/wiki/Explore)** the contents of the catalogs while devices are disconnected,
-- Organize your collection of **[Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Device)**, **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Device)** devices,  and **[Virtual](https://github.com/StephaneCouturier/Katalog/wiki/Devices)** storage devices,and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
+- Organize your collection of **[Catalogs](https://github.com/StephaneCouturier/Katalog/wiki/Device)**, **[Storage](https://github.com/StephaneCouturier/Katalog/wiki/Device)** devices,  and **[Virtual](https://github.com/StephaneCouturier/Katalog/wiki/Device)** storage devices,and get **[Statistics](https://github.com/StephaneCouturier/Katalog/wiki/Statistics)**,
 - Available in English, French, Czech, and German.
 - Available on Linux and Windows.
 
